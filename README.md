@@ -1,191 +1,77 @@
-<!--
-**fnusda/fnusda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-# 👋 Hello, I'm Felipe Francisco Nusda
+```
+<div align="center">
 
-⚡ Electrical Engineer | 📊 Data Analytics | 🤖 Machine Learning | 🌍 Spatial Intelligence  
+<a href="https://git.io/typing-svg">
+  
+</a>
 
-Exploring **complex systems**, **spatial data**, and the **human dimension of technology** through engineering, data analytics, and responsible AI.
+<br />
 
-I work at the intersection of **engineering, data science, and geospatial intelligence**, developing data-driven solutions for infrastructure systems, utilities, and complex socio-technical environments.
+![16-Bit Mode]([suspicious link removed])
+![Region]([suspicious link removed])
+![Status]([suspicious link removed])
 
----
-
-# 🧠 Research Interests
-
-🔬 Machine Learning for infrastructure systems  
-🌍 Spatial data analytics and geospatial intelligence  
-⚖️ AI governance and responsible AI  
-🧩 Computational semiotics and knowledge representation  
-👥 Human-centered data science
+</div>
 
 ---
 
-# 🛠 Tech Stack
+## 🕹️ CHARACTER SHEET (`STATUS`)
 
-## 💻 Languages
+```text
++======================================================================+
+|  PLAYER 1 : Felipe Francisco Nusda (@fnusda)                         |
+|  CLASS    : Automation &amp; Data Engineer (RPA / Web / GIS / Pipelines) |
+|  GUILD    : Operações Comerciais &amp; Geotecnologias                    |
+|----------------------------------------------------------------------|
+|  HP  [████████████████████] 100/100  (Resiliência &amp; TDD)             |
+|  MP  [██████████████████░░]  90/100  (Automação &amp; Scripting)         |
+|  XP  [█████████████████░░░]  85/100  (Engenharia de Dados &amp; GIS)     |
++======================================================================+
 
-🐍 Python  
-🗄 SQL  
-📊 R  
-⚙️ VBA
+```
 
----
+&gt; *"Transformando processos manuais e sistemas legados em pipelines automatizados, rápidos e confiáveis — sem precisar de continues."*
 
-## 📊 Data Science & Machine Learning
-
-- pandas
-- numpy
-- scikit-learn
-- TensorFlow
-- PyTorch
-- networkx
-- city2graph
-
----
-
-## 📈 Visualization & Business Intelligence
-
-- Power BI
-- matplotlib
-- seaborn
+* 🔭 **Missão Atual:** Construir automações de alta performance, robôs coletores de dados, integrações com sistemas GIS/Mainframe e *dashboards* automatizados.
+* ⚡ **Especialidade:** Unir **Python**, **Google Apps Script**, **JavaScript** e **VBA** para eliminar retrabalho e escalar operações de dados.
+* 🧪 **Buff Ativo:** Refatoração com **TDD**, *Data Quality* (*Data Expectations* &amp; *Dead Letter Queue*) e logs estruturados.
 
 ---
 
-## 🌍 Geospatial & Spatial Data
+## 🎒 INVENTORY (`TECH STACK &amp; WEAPONS`)
 
-- ArcGIS
-- geopandas
+### ⚔️ Primary Weapons (Linguagens &amp; Automação)
 
----
+![Google Apps Script]([suspicious link removed]) ![VBA]([suspicious link removed]) 
 
-## 🧰 Tools & Environment
+### 🛡️ Magic Items (Dados, Scraping &amp; GIS)
 
-- Git
-- Jupyter
-- Linux
-- Visual Studio Code
+![BeautifulSoup]([suspicious link removed]) ![ArcGIS]([suspicious link removed]) 
 
 ---
 
-# 🚀 Featured Projects
+## 🗺️ MAIN QUESTS (`PROJETOS EM DESTAQUE`)
 
-## 💧 Leak Prediction in Water Distribution Networks using Machine Learning
-
-Machine learning models applied to **water distribution networks** to identify potential leaks and anomalies using historical operational data.
-
-🔎 Techniques:
-- Regression and classification models
-- Infrastructure monitoring
-- Data preprocessing and feature engineering
-
----
-
-## 🌍 Spatial Analysis of Utility Infrastructure using GIS
-
-Geospatial analysis of infrastructure systems combining **GIS tools and data analytics** to understand spatial patterns and optimize decision making.
-
-🔎 Techniques:
-- Spatial clustering
-- Infrastructure mapping
-- Geospatial data processing
+| Stage       | Quest (Projeto)                            | Loot / Resultado                                                                                                                                       | Stack                                  |
+| ----------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
+| **STAGE 1** | **🤖 RPA Mainframe &amp; Central de Protesto** | Macros de alta velocidade conectadas ao terminal IBM (`pw3270`), com *buffer* em lotes, prevenção de erros e painel operacional.                       | `VBA` `Excel` `pw3270`                 |
+| **STAGE 2** | **🕷️ Robô Coletor &amp; API Interception**    | Automação em navegador com interceptação de endpoints REST, renovação automática de *Bearer Token* (JWT) e gravação direta em diretório local.         | `JS` `REST API` `JWT`                  |
+| **STAGE 3** | **🌍 Web Scraping, GIS &amp; Rotas**           | Raspagem em mapas dinâmicos (Leaflet) e portais imobiliários, enriquecimento de planilhas via `ArcGIS Notebook` e otimização de rotas.                 | `Python` `Selenium` `Playwright` `BS4` |
+| **STAGE 4** | **📊 Ecossistema Google Workspace**        | Sincronização bidirecional de abas, gerador web com integração GIS, Kanban com envio automático de relatórios e *parser* de WhatsApp para Sheets.      | `Apps Script` `Sheets` `HTML/CSS`      |
+| **STAGE 5** | **🧪 Pipeline TDD &amp; Data Quality**         | Refatoração modular com validação de *schema*, isolamento de falhas em *Dead Letter Queue (DLQ)*, *logging* estruturado e higienização para Mainframe. | `Python` `Pandas` `TDD`                |
 
 ---
 
-## 📊 Data Analytics Dashboards for Infrastructure Systems
-
-Development of **interactive dashboards** for operational and strategic decision making using Business Intelligence tools.
-
-🔎 Tools:
-- Power BI
-- Data modeling
-- Data visualization
+## 🏆 HIGH SCORES (`GITHUB STATS`)
 
 ---
 
-# 🎓 Educational Background
+## 💾 SAVE POINT (`CONTATOS &amp; PORTAL`)
 
-📚 **Master's Degree in Production Engineering**  
-Federal University of Technology – Paraná (UTFPR)
+![Visitors]([suspicious link removed])
 
-⚡ **Bachelor’s Degree in Electrical Engineering**  
-Centro de Ensino Superior dos Campos Gerais (CESCAGE)
+**GAME OVER? NO — PRESS F5 TO CONTINUE**
 
-🌍 **Bachelor’s Degree in Geography**  
-State University of Ponta Grossa (UEPG)
+Só ficou faltando substituir `[SEU-EMAIL]` no botão de contato (ou removê-lo, caso não queira exibir e-mail no perfil público). Para ativar, crie o repositório público **fnusda** no seu GitHub e salve esse conteúdo no `README.md` dele.
 
-📊 **MBA in Data Science and Analytics**  
-USP – ESALQ
-
-📈 **MBA in Business Intelligence**  
-Universidade Positivo
-
-📋 **MBA in Project Management**  
-Poli USP Pro
-
-🦺 **Specialization in Occupational Safety Engineering**  
-Universidade Cruzeiro do Sul
-
-🌐 **Specialization in Open-Source Software for Territorial Management**  
-State University of Ponta Grossa (UEPG)
-
----
-
-# 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fnusda&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fnusda&layout=compact)
-
----
-
-# 📈 Contribution Graph
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=fnusda)
-
----
-
-# 🌐 Connect With Me
-
-🔗 LinkedIn  
-https://www.linkedin.com/in/msc-eng-felipe-francisco-nusda/
-
-🎓 Google Scholar  
-https://scholar.google.com/citations?hl=en&user=zjo23hEAAAAJ
-
-🆔 ORCID  
-https://orcid.org/0000-0002-5697-4846
-
-✉️ Email  
-fnusda@gmail.com
-
----
-
-⭐ *“Engineering and data science applied to complex systems, spatial intelligence, and the responsible future of AI.”*
-
-# ✨ Inspirations
-
-⚡ **Nikola Tesla**
-
-> “Let the future tell the truth, and evaluate each one according to his work and accomplishments.  
-> The present is theirs; the future, for which I really worked, is mine.”
-
-🌍 **John Mbiti**
-
-> “I am because we are; and since we are, therefore I am.”
-
-🤖 **Norbert Wiener**
-
-> “We had better be quite sure that the purpose put into the machine is the purpose which we really desire.”
-
-🌍 **Amílcar Cabral**
-
-> “Hide nothing from the masses of our people. Tell no lies. Expose lies whenever they are told.”
-
-🧠 **Alan Turing**
-
-> “We can only see a short distance ahead, but we can see plenty there that needs to be done.”
-
-🧠 Carl Jung
-
-> “Until you make the unconscious conscious, it will direct your life and you will call it fate.”
+🕹️ Se quiser, posso ajustar algum detalhe da **Character Sheet** (como sua titulação ou resumo de área) ou adicionar links diretos para repositórios específicos na tabela **Main Quests**.
