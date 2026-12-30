@@ -149,12 +149,12 @@ Atuo em colaboração técnica construindo coletores, pipelines validados, autom
 
 <div align="center">
 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=fnusda&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1A1B26&title_color=00F5D4&icon_color=FF007F&text_color=C0CAF5" alt="Felipe Nusda GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=fnusda&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B26&title_color=00F5D4&icon_color=FF007F&text_color=C0CAF5" alt="Felipe Nusda GitHub Stats" />
   <img height="165em" src="https://streak-stats.demolab.com?user=fnusda&theme=tokyonight&hide_border=true&background=1A1B26&stroke=292E42&ring=FF007F&fire=FF007F&currStreakLabel=00F5D4" alt="Felipe Nusda GitHub Streak" />
 
   <br /><br />
 
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=fnusda&bg_color=1A1B26&color=00F5D4&line=FF007F&point=FFFFFF&area=true&hide_border=true&custom_title=XP%20Progression%20%26%20Co-op%20Commits%20(@fnusda)" alt="Activity Graph" />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=fnusda&bg_color=1A1B26&color=00F5D4&line=FF007F&point=FFFFFF&area=true&hide_border=true&custom_title=XP%20Progression%20-%20Co-op%20Commits" alt="Activity Graph" />
 
 </div>
 
@@ -164,18 +164,13 @@ Atuo em colaboração técnica construindo coletores, pipelines validados, autom
 
 <div align="center">
 
-  <a href="mailto:fnusda@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-fnusda%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A1B26" alt="Email fnusda@gmail.com" />
-  </a>
-  <a href="https://github.com/fnusda#-save-point-contatos--portal">
-    <img src="https://img.shields.io/badge/WhatsApp-%40teoriacritica-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A1B26" alt="WhatsApp @teoriacritica" />
-  </a>
-  <a href="https://github.com/fnusda">
-    <img src="https://img.shields.io/badge/GitHub-%40fnusda-8957E5?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1B26" alt="GitHub @fnusda" />
-  </a>
+  <a href="mailto:fnusda@gmail.com"><img src="https://img.shields.io/badge/Gmail-fnusda%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A1B26" alt="Email fnusda@gmail.com" /></a>&nbsp;
+  <a href="https://github.com/fnusda#-save-point-contatos--portal"><img src="https://img.shields.io/badge/WhatsApp-%40teoriacritica-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1A1B26" alt="WhatsApp @teoriacritica" /></a>&nbsp;
+  <a href="https://github.com/fnusda"><img src="https://img.shields.io/badge/GitHub-%40fnusda-8957E5?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1B26" alt="GitHub @fnusda" /></a>
 
   <br /><br />
 
   <sub>🕹️ <b>GAME OVER? NO — PRESS <kbd>F5</kbd> TO CONTINUE</b> (OR INVITE PLAYER 1 TO YOUR REPOSITORY)</sub>
 
+</div>
 </div>
